@@ -40,14 +40,11 @@ def hard_level(hard_num):
     print(f"You lost!The number was {hard_num}")
 
 
-level = input("Choose a difficulty. Type 'easy' or 'hard': ").lower()  # change into lowercase
-Guess_num = random.choice(range(0, 101))  # since 101 is exclusive
-# Guess_word is Global_scope, any code from anywhere can access this
-# inside the local_scope= use "Global global_variable " but this mostly people avoid, so to not to modify the global variable values
-# otherwise use the arguments inside the parameters, so the each function can able to use the global_variable containing value
-
+level = input("Choose a difficulty. Type 'easy' or 'hard': ").lower()  # change to lowercase
+Guess_num = random.choice(range(0, 101))  
 
 if level == "easy":
-    easy_level(Guess_num)  # calling the function out
+    easy_level(Guess_num)  # calling function out
 elif level == "hard":
+
     hard_level(Guess_num)
